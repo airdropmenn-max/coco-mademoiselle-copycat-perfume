@@ -2,19 +2,20 @@ import os
 from pathlib import Path
 
 TEXT = (
-    "Beginner's kitchen-table Coco Mademoiselle (10 ml, no lab), mixed this "
-    "afternoon from essential oils, with lychee and white musk as fragrance "
-    "oils. In a small "
-    "glass, base first—2 drops patchouli, 1 vetiver (both very strong), "
-    "5 vanilla, 7 white musk. Heart: 5 May rose, 3 jasmine, 3 lychee. "
-    "Top last: 6 Sicilian orange, "
-    "4 bergamot. All 36 drops ≈1.8 ml; stir in 7.7 ml perfumer's alcohol "
-    "(or 190-proof Everclear/vodka) + 0.5 ml distilled water = 10 ml. "
-    "Cap 48 hours—no long maceration—chill 1 hour, coffee-filter into a "
-    "10 ml spray bottle and wear it. My twist: base-first, chill-filtered, like "
-    "cold-brew for perfume. Patch-test; keep from flame, eyes and children; "
-    "skip irritated skin. Sicilian orange sparkles first, then reverses "
-    "into a warm vanilla-patchouli-white musk dry-down."
+    "Beginner's kitchen-table Coco Mademoiselle copycat (10 ml, no lab): "
+    "mix this afternoon, wear tonight. Pipette, glass, coffee filter, "
+    "10 ml spray bottle; lychee and white musk are fragrance oils. "
+    "Base first—3 drops patchouli, 1 vetiver (both strong), "
+    "5 vanilla, 6 white musk. Heart: 5 May rose, 3 jasmine, 3 lychee. "
+    "Top last: 6 Sicilian orange, 4 bergamot. "
+    "36 drops ≈1.8 ml; stir into 7.7 ml (≈1½ tsp) perfumer's alcohol "
+    "or 190-proof Everclear—not vodka—+ 10 drops distilled water = 10 ml. "
+    "Chill 1 hour, coffee-filter into bottle, shake, spray; "
+    "48-hour rest optional, rounder—no long maceration. "
+    "Twist: base-first, chill-filtered, like "
+    "cold-brew for perfume. Patch-test; keep from flame, eyes, children. "
+    "Sicilian-orange sparkle over May rose settles into warm "
+    "patchouli-vanilla-white musk that stays."
 )
 
 
